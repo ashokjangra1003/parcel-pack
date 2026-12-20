@@ -1,0 +1,8 @@
+/parcel-pack
+/parcel-pack.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
